@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "IconShapeIconifySisOverlay",
+    theme: "IconShapeIconifySis",
+    product_specific: true,
+}

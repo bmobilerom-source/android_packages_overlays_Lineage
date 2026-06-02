@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "IconPackIconifyIpas6AndroidOverlay",
+    theme: "IconPackIconifyIpas6Android",
+    product_specific: true,
+}

@@ -1,0 +1,8 @@
+Iconify-derived overlay assets
+==============================
+Source: https://github.com/Mahmud0808/Iconify
+Tag: v7.3.0
+License: GPL-3.0
+
+Overlay templates imported from app/src/main/assets/Overlays/ and converted
+to LineageOS runtime_resource_overlay Soong modules.
