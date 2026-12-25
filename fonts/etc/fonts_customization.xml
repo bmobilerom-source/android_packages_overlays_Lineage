@@ -21,4 +21,99 @@
     </family>
     <alias name="rubik-medium" to="rubik" weight="500" />
     <alias name="rubik-bold" to="rubik" weight="700" />
+
+    <!-- ROM Nerve Centre: accuratist = Accuratist -->
+    <family customizationType="new-named-family" name="accuratist">
+        <font weight="400" style="normal">Accuratist-Regular.ttf</font>
+        <font weight="500" style="normal">Accuratist-Medium.ttf</font>
+        <font weight="700" style="normal">Accuratist-Bold.ttf</font>
+    </family>
+    <alias name="accuratist-medium" to="accuratist" weight="500" />
+    <alias name="accuratist-bold" to="accuratist" weight="700" />
+    <!-- end of accuratist -->
+
+    <!-- ROM Nerve Centre: arvo = Arvo -->
+    <family customizationType="new-named-family" name="arvo">
+        <font weight="400" style="normal">BmxArvo-Regular.ttf</font>
+        <font weight="500" style="normal">BmxArvo-Medium.ttf</font>
+        <font weight="700" style="normal">BmxArvo-Bold.ttf</font>
+    </family>
+    <alias name="arvo-medium" to="arvo" weight="500" />
+    <alias name="arvo-bold" to="arvo" weight="700" />
+    <!-- end of arvo -->
+
+    <!-- ROM Nerve Centre: fraunces = Fraunces -->
+    <family customizationType="new-named-family" name="fraunces">
+        <font weight="400" style="normal">BmxFraunces-Regular.ttf</font>
+        <font weight="500" style="normal">BmxFraunces-Medium.ttf</font>
+        <font weight="700" style="normal">BmxFraunces-Bold.ttf</font>
+    </family>
+    <alias name="fraunces-medium" to="fraunces" weight="500" />
+    <alias name="fraunces-bold" to="fraunces" weight="700" />
+    <!-- end of fraunces -->
+
+    <!-- ROM Nerve Centre: inter = Inter -->
+    <family customizationType="new-named-family" name="inter">
+        <font weight="400" style="normal">BmxInter-Regular.ttf</font>
+        <font weight="500" style="normal">BmxInter-Medium.ttf</font>
+        <font weight="700" style="normal">BmxInter-Bold.ttf</font>
+    </family>
+    <alias name="inter-medium" to="inter" weight="500" />
+    <alias name="inter-bold" to="inter" weight="700" />
+    <!-- end of inter -->
+
+    <!-- ROM Nerve Centre: ios = Clean -->
+    <family customizationType="new-named-family" name="ios">
+        <font weight="400" style="normal">IOS-Regular.ttf</font>
+        <font weight="500" style="normal">IOS-Medium.ttf</font>
+        <font weight="600" style="normal">IOS-SemiBold.ttf</font>
+        <font weight="700" style="normal">IOS-Bold.ttf</font>
+    </family>
+    <alias name="ios-medium" to="ios" weight="500" />
+    <alias name="ios-bold" to="ios" weight="700" />
+    <!-- end of ios -->
+
+    <!-- ROM Nerve Centre: oxygen = Modern -->
+    <family customizationType="new-named-family" name="oxygen">
+        <font weight="400" style="normal">OnePlusSans-Regular.ttf</font>
+        <font weight="500" style="normal">OnePlusSans-Medium.ttf</font>
+        <font weight="700" style="normal">OnePlusSans-Bold.ttf</font>
+    </family>
+    <alias name="oxygen-medium" to="oxygen" weight="500" />
+    <alias name="oxygen-bold" to="oxygen" weight="700" />
+    <!-- end of oxygen -->
+
+    <!-- ROM Nerve Centre: galaxysans = Smooth -->
+    <family customizationType="new-named-family" name="galaxysans">
+        <font weight="300" style="normal">SamsungOne-Light.ttf</font>
+        <font weight="400" style="normal">SamsungOne-Regular.ttf</font>
+        <font weight="500" style="normal">SamsungOne-Medium.ttf</font>
+        <font weight="700" style="normal">SamsungOne-Bold.ttf</font>
+    </family>
+    <alias name="galaxysans-medium" to="galaxysans" weight="500" />
+    <alias name="galaxysans-bold" to="galaxysans" weight="700" />
+    <!-- end of galaxysans -->
+
+    <!-- ROM Nerve Centre: sanfranciscopro = Simple -->
+    <family customizationType="new-named-family" name="sanfranciscopro">
+        <font weight="300" style="normal">SF-Pro-Display-Light.ttf</font>
+        <font weight="400" style="normal">SF-Pro-Display-Regular.ttf</font>
+        <font weight="500" style="normal">SF-Pro-Display-Medium.ttf</font>
+        <font weight="600" style="normal">SF-Pro-Display-Semibold.ttf</font>
+        <font weight="700" style="normal">SF-Pro-Display-Bold.ttf</font>
+    </family>
+    <alias name="sanfranciscopro-medium" to="sanfranciscopro" weight="500" />
+    <alias name="sanfranciscopro-bold" to="sanfranciscopro" weight="700" />
+    <!-- end of sanfranciscopro -->
+
+    <!-- ROM Nerve Centre: slim = Slim -->
+    <family customizationType="new-named-family" name="slim">
+        <font weight="300" style="normal">Slim-Light.ttf</font>
+        <font weight="400" style="normal">Slim-Regular.ttf</font>
+        <font weight="500" style="normal">Slim-Medium.ttf</font>
+        <font weight="700" style="normal">Slim-Bold.ttf</font>
+    </family>
+    <alias name="slim-medium" to="slim" weight="500" />
+    <alias name="slim-bold" to="slim" weight="700" />
+    <!-- end of slim -->
 </fonts-modification>
